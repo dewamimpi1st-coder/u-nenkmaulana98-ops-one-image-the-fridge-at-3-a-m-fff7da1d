@@ -1,0 +1,1 @@
+{"description":"Deterministic stdlib-only renderer for the make.fun fridge-at-3am image bounty","name":"one-image-the-fridge-at-3-a-m","private":true,"scripts":{"start":"node main.ts"},"type":"module"}
